@@ -1,0 +1,29 @@
+package com.example.midterm.model;
+
+import androidx.annotation.NonNull;
+import androidx.room.Entity;
+import androidx.room.PrimaryKey;
+
+@Entity(tableName = "saved")
+public class Saved {
+
+    @NonNull
+    @PrimaryKey(autoGenerate = false)
+    private String idFood;
+
+    private String ingredients;
+
+    public Saved(@NonNull String idFood, String ingredients) {
+        this.idFood = idFood;
+        this.ingredients = ingredients;
+    }
+
+    @NonNull
+    public String getIdFood() {
+        return idFood;
+    }
+
+    public String getIngredients() {
+        return ingredients;
+    }
+}
